@@ -92,6 +92,7 @@ website:
       - section: "隣接分野"
         contents:
           - text: "26/経済をめぐる政治過程"
+            href: 26_economy.html
           - text: "27/国際関係をめぐる政治過程"
           - text: "28/権威主義における政治過程"
       - section: "まとめと試験（後期）"

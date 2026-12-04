@@ -1,0 +1,334 @@
+---
+title: "26/経済をめぐる政治過程"
+date: 2026/12/10
+
+modified-date: today
+
+format: 
+  revealjs:
+    footer: "経済をめぐる政治過程"
+    mermaid:
+      theme: neutral
+
+metadata-files: 
+  - "style/slide.yml"
+---
+
+
+## 出席登録をお願いします
+![](figs/attendance_webclass.png)
+
+## 今日の目次
+
+1. はじめに
+1. 政治と経済
+1. 財の種類と公共財
+1. 財政政策をめぐる政治
+1. 金融政策をめぐる政治
+1. まとめ
+
+# はじめに
+::: {.notes}
+目標15分
+:::
+## 先週のRPより (X/X)
+TBD
+
+## 本日の目的と到達目標
+#### 目的
+経済をめぐる政治過程を考察する。政治と経済、政府と市場の関係を経済学的に検討したうえで、財政政策と金融政策それぞれに関する政治過程を概観し、経済と政治がお互いにどのような影響を及ぼし合うのかを考える。
+
+::: {.fragment .fade-in}
+#### 到達目標
+1. 価値の配分に着目して、政治と経済の違いを説明できる。
+1. 競合性と排除性に着目して、財の種類を4つに分類できる。
+1. 財政政策に関して、政治的景気循環論と党派性理論をそれぞれ説明できる。
+1. 中央銀行の独立性が経済実績にどのような影響を与えるのかを理論的に説明できる。
+
+:::
+
+## 本日の授業の位置付け
+![](figs/graphic_syllabus_pp.png)
+
+# 政治と経済
+## 質問
+デイビッド・イーストンは『政治は価値の権威的配分』であると定義しました。この政治の定義を今まで聞いたことはありますか。聞いたことがある場合どこで聞きましたか。どういうことか説明できますか。
+
+[WebClassチャット](https://webclass.komazawa-u.ac.jp/webclass/login.php?id=d7220eaa44ec4003e71d1791600f8090)で回答
+
+## 政治と経済
+#### 政治 (politics)
+::: {.columns}
+::: {.column width=70%}
+価値の**権威**的配分
+
+::: {.incremental}
+- 例：徴税と再分配→強制力が伴う
+
+:::
+
+::: {.fragment .fade-in}
+#### 経済 (economy)
+価値の**水平**的配分
+
+::: {.incremental}
+- 例：コンビニにおける買い物→市場における自発的交換
+- ある条件が満たされれば、市場取引は効率的な価値配分をもたらす
+
+:::
+:::
+:::
+
+::: {.column width=30%}
+![David Easton (1917-2014)](figs/DavidEaston.jpg)
+:::
+
+
+:::
+
+## 政治の意味
+以下の場合は市場取引が効率的でなくなるので、政治が登場
+
+::: {.incremental}
+- 市場の失敗への対応（後述）
+  - 市場が存在しなかったり、独占が生じたり、完全な情報が存在しなかったり…
+- **公平性**の確保
+  - 市場の価値配分は効率的ではあっても公平ではない
+  - 福祉の拡大と混合経済化
+
+:::
+
+## G7諸国の政府支出（対GDP比）
+<iframe src="https://ourworldindata.org/grapher/historical-gov-spending-gdp?tab=line&country=JPN~USA~DEU~GBR~FRA~ITA~CAN" loading="lazy" style="width: 100%; height: 600px; border: 0px none;" allow="web-share; clipboard-write"></iframe>
+
+# 財の種類と公共財
+## 財の2つの性質
+::: {.incremental}
+- **排除性**…対価を支払わない人を排除できること
+- **競合性**…ある人の消費が他の人の消費を妨げること
+
+:::
+
+::: {.fragment .fade-in}
+例：ペットボトルの水
+
+::: {.incremental}
+- 排除性→対価を支払わないと入手不可
+- 競合性→誰かが飲んだら他の人は消費不可
+
+:::
+:::
+
+## 4種の財
+::: {.fragment .fade-in}
+|              | 排除可能 | 排除不能 | 
+| ------------ | -------- | -------- | 
+| **競合的**   | 私的財   | 共有財   | 
+| **非競合的** | クラブ財 | 公共財   | 
+
+:::
+
+::: {.fragment .fade-in}
+ワーク（[チャット](https://webclass.komazawa-u.ac.jp/webclass/login.php?id=d7220eaa44ec4003e71d1791600f8090)）…私的財・クラブ財・共有財・公共財の例をそれぞれ1つずつ考え、書き込んでみてください。
+:::
+
+::: {.fragment .fade-in}
+私的財以外は「（広義の）**公共財**」
+
+::: {.incremental}
+- 「**市場の失敗**」…市場に任せると過小供給
+- 政府による強制力＝価値の権威的配分＝政治が必要
+
+:::
+:::
+
+
+## オルソン『集合行為論』[^olson1965]
+::: {.columns}
+
+::: {.column width=65%}
+#### 集合行為 (collective action)
+ある集団の共通の利益を達成するための行動
+
+::: {.fragment .fade-in}
+#### フリーライダー問題 (free-rider problem)
+合理的な個人は集合行為から逃れる誘因をもつ
+:::
+
+::: {.fragment .fade-in}
+例：国防サービス
+
+::: {.incremental}
+- 国防サービスの提供は集合行為
+- その利益は国民全員に恩恵（＝**公共財**）
+- 集合行為に協力しないのが合理的
+
+:::
+:::
+:::
+
+::: {.column width=30%}
+![Mancur Olson (1932-98)](https://upload.wikimedia.org/wikipedia/en/3/36/Mancur_Olson.jpg){width=70%}
+
+:::
+
+
+:::
+
+[^olson1965]: Olson, Mancur. 1965. *The Logic of Collective Action: Public Goods and the Theory of Groups*
+
+
+
+# 財政政策をめぐる政治
+## 財政政策（fiscal policy）
+政府の税収と支出を通じて経済に影響を及ぼそうとする政策
+
+::: {.fragment .fade-in}
+#### 財政出動（fiscal stimulus）
+政府支出の増加や減税によって総需要を拡大させようとする政策→経済成長と低失業高インフレ
+:::
+
+::: {.fragment .fade-in}
+#### 緊縮財政（austerity）
+政府支出の削減や増税によって総需要を抑制し、財政赤字や政府債務の縮小を目指す政策→経済減速と高失業低インフレ
+
+:::
+
+::: {.fragment .fade-in}
+**ケインズ主義経済学**の下では、不況期に財政出動を、好況期に緊縮財政をするのが推奨
+:::
+
+## アンケート
+総理大臣／与党党首であるあなたは来年参議院議員選挙を控えており、与党を勝たせる必要があります。現在、景気はやや停滞しており、インフレも深刻ではありません。この状況においてあなたは財政出動と緊縮財政どちらを取りますか。
+
+[WebClass](https://webclass.komazawa-u.ac.jp/webclass/login.php?id=a79699c1255bd349c209a2b3d541e99d&page=1)で回答
+
+## 政治的景気循環
+#### political business cycle[^nordhaus1975]
+::: {.columns}
+::: {.column width=70%}
+選挙の時期に合わせて景気の拡張と後退の波が出現
+
+::: {.incremental}
+- 選挙前：再選可能性を高めるために景気を良くしたい→財政出動が行われ低失業高インフレに
+- 選挙後：景気の過熱によるインフレに対応する必要→緊縮財政が行われ高失業低インフレに
+
+:::
+
+:::
+
+::: {.column width=30%}
+![William Nordhaus (1941-2026)](https://upload.wikimedia.org/wikipedia/commons/0/09/William_Nordhaus_EM1B6005_%2846234137031%29.jpg?utm_source=ja.wikipedia.org&utm_campaign=imageinfo&utm_content=original)
+:::
+
+:::
+
+[^nordhaus1975]: Nordhaus, W. D. (1975). The political business cycle. *The Review of Economic Studies, 42*(2), 169-190. 
+
+
+## 党派性理論
+#### partisan theory[^hibbs1977]
+::: {.columns}
+::: {.column width=70%}
+政権の党派性によりマクロ経済実績が異なる
+
+::: {.incremental}
+- 右派：使用者や資産家の支持→緊縮的な財政政策→低インフレ・高失業
+- 左派：労働者や低所得者の支持→拡張的な財政政策→高インフレ・低失業
+
+:::
+:::
+
+::: {.column width=30%}
+![Douglas Hibbs](https://i1.rgstatic.net/ii/profile.image/272748819775490-1442039794494_Q128/Douglas-Hibbs-Jr.jpg){width=100%}
+:::
+
+
+:::
+
+[^hibbs1977]: Hibbs, D. A. (1977). Political parties and macroeconomic policy. *American Political Science Review, 71*(4), 1467-1487.
+
+# 金融政策をめぐる政治
+## 金融政策（monetary policy）
+貨幣供給量や利子率操作を通じて経済に影響を及ぼそうとする政策
+
+::: {.incremental}
+- 手段：公開市場操作と政策金利操作
+
+:::
+
+::: {.fragment .fade-in}
+#### 金融緩和（monetary easing）
+貨幣供給量を増やしたり利子率を下げたりして有効需要を喚起→経済成長と低失業高インフレ
+
+:::
+
+::: {.fragment .fade-in}
+#### 金融引き締め（monetary tightening）
+貨幣供給量を減らしたり利子率を上げたりして有効需要を抑制→経済減速と高失業低インフレ
+
+:::
+
+## 中央銀行（central bank）
+::: {.columns}
+::: {.column width=65%}
+国家やある通貨圏の**中核となる銀行**で、金融政策を担当
+
+::: {.incremental}
+- 通貨を発行し、民間銀行や政府の預金を受け入れ、資金不足の際には最後の貸し手になる
+- 例：**日本銀行**（BoJ）、連邦準備制度（FRB）、欧州中央銀行（ECB）、イングランド銀行（BoE）
+
+:::
+
+:::
+
+::: {.column width=35%}
+![中央銀行の役割](https://dol.ismcdn.jp/mwimgs/0/f/-/img_0fdfc90a98f13a48ea4f3303aa6a2eab83469.jpg)
+:::
+
+:::
+
+## 質問
+アメリカのトランプ大統領は中央銀行にあたる連邦準備制度理事会（FRB）に対してこれまでたびたび利下げを行うよう介入を行ってきました（[記事](https://news.yahoo.co.jp/articles/247eb69ff884759dfff200fcdba70a5831725242)）。
+
+1. トランプはなぜこのような要求を行うのでしょうか。
+1. トランプのこの行動は何が問題でしょうか。特に経済に与える影響を踏まえて考えてみてください。
+
+[WebClassチャット](https://webclass.komazawa-u.ac.jp/webclass/login.php?id=d7220eaa44ec4003e71d1791600f8090)で回答
+
+## 中央銀行の独立性
+中央銀行がどれだけ政府から独立して金融政策を決定・遂行できるか
+
+::: {.incremental}
+- 独立した中央銀行は物価の安定に必要：
+  - 政治家は再選のために積極財政・金融緩和志向
+  - 他方、選挙で選ばれない中央銀行なら、景気を気にせず引き締めができる
+  - こうした違いは**インフレ期待**にも影響
+     - インフレが上がるとみんなが思っていると本当に上がる
+     - 独立中銀のインフレ抑制の約束は信用できる→期待インフレが下がる
+
+:::
+
+# まとめ
+## 本日の目的と到達目標
+#### 目的
+経済をめぐる政治過程を考察する。政治と経済、政府と市場の関係を経済学的に検討したうえで、財政政策と金融政策それぞれに関する政治過程を概観し、経済と政治がお互いにどのような影響を及ぼし合うのかを考える。
+
+::: {.fragment .fade-in}
+#### 到達目標
+1. 価値の配分に着目して、政治と経済の違いを説明できる。
+1. 競合性と排除性に着目して、財の種類を4つに分類できる。
+1. 財政政策に関して、政治的景気循環論と党派性理論をそれぞれ説明できる。
+1. 中央銀行の独立性が経済実績にどのような影響を与えるのかを理論的に説明できる。
+
+:::
+
+## 次回までに
+#### 事後学習
+
+ - 授業資料を見直し、目標到達をセルフチェック
+ - WebClass上でのリアクションペーパー入力（日曜日まで）
+ 
+#### 事前学習
+
+ - 【事前】教科書（XIV-3、XV-3）を読む。

@@ -1,0 +1,14 @@
+---
+title: "26/経済をめぐる政治過程"
+modified-date: today
+format: html
+abstract:
+  経済をめぐる政治過程を考察する。政治と経済、政府と市場の関係を経済学的に検討したうえで、財政政策と金融政策それぞれに関する政治過程を概観し、経済と政治がお互いにどのような影響を及ぼし合うのかを考える。
+---
+
+### 準備学習
+- [ ] 【事前】教科書（XIV-3、XV-3）を読む。
+- [ ] 【事後】配布資料やノートを見直し、当該回の到達目標が達成できているかチェックする。
+
+### スライド
+{{< revealjs file="26_economy_slide.html" height="900px" class="ratio ratio-4x3" full-screen-link="true">}}
