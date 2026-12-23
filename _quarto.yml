@@ -100,7 +100,9 @@ website:
       - section: "まとめと試験（後期）"
         contents:
           - text: "29/後期のまとめ"
+            href: 29_review.html
           - text: "30/後期期末試験"
+            href: 30_exam.html
       - section: "付録"
         contents:
           - text: "付録01/スライドの保存方法"
